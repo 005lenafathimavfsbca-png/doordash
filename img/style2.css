@@ -1,0 +1,52 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background: wheat;
+}
+
+.homebanner img{
+    height:550px;
+}
+.top{
+    background: white;
+    color:black;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /*box-shadow: 0 2px 8px black;*/
+}
+.logo{
+    height: 70px;
+    width: 60px;
+    margin-right: 12px;
+}
+.bytop{
+    flex: 1;
+    margin-right: 12px;
+}
+p{
+    color: grey;
+}
+
+.open{
+    background: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    float: right;
+    margin-right:10px;
+    padding: 8px 18px;
+    border: none;
+}
+.doorlogo{
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    padding: 30px;
+    font-size: 40px;
+    position: absolute;
+    /* left: 99%; */
+    top: 212px;
+    font-weight: bold;
+}
